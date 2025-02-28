@@ -11,9 +11,14 @@ The user interface in *Super Mario Bros.* (1985) for the **Nintendo Entertainmen
    - Located in the top-left corner.
    - Represents the accumulated score by collecting coins, defeating enemies, and completing levels.
 
+![UI Super Mario](https://github.com/HuggoESC/ARCADE/blob/main/UI%20Imatges/SMB_Title_Screen.png)
+
 2. **Number of Coins** (`⭑ × 00`)
    - Displayed next to the coin icon.
    - Increases with each collected coin. Reaching 100 grants an extra life.
+
+![UI Super Mario](https://github.com/HuggoESC/ARCADE/blob/main/UI%20Imatges/SMB_score_bar.png)
+
 
 3. **Current World and Level** (`WORLD 1-1`)
    - Positioned at the top center of the screen.
@@ -26,6 +31,8 @@ The user interface in *Super Mario Bros.* (1985) for the **Nintendo Entertainmen
 5. **Number of Lives** (`M × 3` or similar)
    - Usually shown at the start of a game or after losing a life.
    - Indicates how many chances the player has before *Game Over*.
+
+![UI Super Mario](https://github.com/HuggoESC/ARCADE/blob/main/UI%20Imatges/StompThatGoombaNES.png)
 
 ### 🎨 Design and Aesthetics
 - **Pixel font**: Readable and in uppercase to ensure clarity on low-resolution CRT screens.
